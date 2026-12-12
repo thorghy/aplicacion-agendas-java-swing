@@ -1,0 +1,13 @@
+<index version="2.0">
+  <indexitem text="Borrado" target="borrado"/>
+  <indexitem text="Creación" target="creacion"/>
+  <indexitem text="Edición" target="edicion"/>
+  <indexitem text="Menú inicio" target="inicio"/>
+  <indexitem text="Modo ignorar" target="modo_ignorar"/>
+  <indexitem text="Personalización" target="personalizacion"/>
+  <indexitem text="Tareas" target="tareas">
+    <indexitem text="borrado" target="borrado"/>
+    <indexitem text="creación" target="creacion"/>
+    <indexitem text="edición" target="edicion"/>
+  </indexitem>
+</index>
